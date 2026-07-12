@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Shifa ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+overflow:hidden;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff5fa2,#ff9a9e,#ffd86f,#a18cd1);
+background-size:400% 400%;
+animation:bg 10s ease infinite;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+width:90%;
+max-width:850px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 0 30px rgba(0,0,0,.3);
+z-index:10;
+}
+
+h1{
+font-size:48px;
+color:white;
+text-shadow:3px 3px 8px black;
+margin-bottom:10px;
+}
+
+h2{
+color:#fffacd;
+font-size:28px;
+margin-bottom:20px;
+}
+
+img{
+width:250px;
+height:250px;
+border-radius:50%;
+border:8px solid white;
+object-fit:cover;
+box-shadow:0 0 30px gold;
+margin:20px;
+}
+
+p{
+font-size:22px;
+color:white;
+line-height:1.6;
+text-shadow:2px 2px 5px black;
+}
+
+.stickers{
+font-size:40px;
+margin:15px;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+50%{transform:translateY(-12px);}
+}
+
+.firework{
+position:absolute;
+font-size:35px;
+animation:fire 5s linear infinite;
+}
+
+@keyframes fire{
+0%{
+transform:translateY(100vh) scale(.5);
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) scale(2);
+opacity:0;
+}
+}
+
+.balloon{
+position:absolute;
+font-size:45px;
+animation:float 10s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+}
+100%{
+transform:translateY(-120vh);
+}
+}
+
+footer{
+margin-top:20px;
+color:white;
+font-size:18px;
+font-style:italic;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="stickers">
+🎉 🎂 🎈 🎁 🥳 🎊 👑 🎈 🎉
+</div>
+
+<h1>🎂 Happy Birthday 🎂</h1>
+
+<h2>Dear Shifa ❤️</h2>
+
+<img src="shifa.jpg" alt="Shifa">
+
+<p>
+
+Wishing you a very Happy <b>19th Birthday!</b><br><br>
+
+May your life always be filled with happiness,
+good health, success, laughter and countless
+beautiful memories.
+
+You deserve all the love and joy in the world.
+
+Have an amazing birthday and an even more
+wonderful year ahead!
+
+🎂🎁🎈✨💖
+
+</p>
+
+<footer>
+Made with ❤️ by Your Loving Brother
+</footer>
+
+</div>
+
+<script>
+
+function fireworks(){
+
+let f=document.createElement("div");
+
+f.className="firework";
+
+f.innerHTML=["🎆","✨","💥","🎇","🌟"][Math.floor(Math.random()*5)];
+
+f.style.left=Math.random()*100+"vw";
+
+f.style.animationDuration=(3+Math.random()*3)+"s";
+
+document.body.appendChild(f);
+
+setTimeout(()=>{
+f.remove();
+},6000);
+
+}
+
+setInterval(fireworks,250);
+
+
+function balloons(){
+
+let b=document.createElement("div");
+
+b.className="balloon";
+
+b.innerHTML=["🎈","🎈","🎈","🎊","🥳","🎉"][Math.floor(Math.random()*6)];
+
+b.style.left=Math.random()*100+"vw";
+
+b.style.animationDuration=(8+Math.random()*5)+"s";
+
+document.body.appendChild(b);
+
+setTimeout(()=>{
+b.remove();
+},13000);
+
+}
+
+setInterval(balloons,500);
+
+</script>
+
+</body>
+</html>
